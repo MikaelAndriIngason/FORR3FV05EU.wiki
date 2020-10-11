@@ -1,6 +1,11 @@
 ## 2.1) Grunnatriðin í 3D tölvugrafík
 **A) Rasterization og ray-tracing**  
-Rasterization breytir þríhyrningunum í 3D model-um í pixels eða punkta á 2D skjá. Hvert pixel er gefið upphaflega litagildið úr þríhyrninginum. Skyggingin fer svo eftir hverning ljósin í senuni hittir pixel-ið.
+Rasterization breytir þríhyrningunum í 3D model-um í pixels eða punkta á 2D skjá. Hvert pixel er gefið upphaflega litagildið úr þríhyrninginum. Skyggingin fer svo eftir hverning ljósin í senuni hittir pixel-ið. 
+
+Ray-tracing er tækni sem fær ljós í tölvum til að haga sér eins og í alvöru heimunum. Það virkar með því að líkja eftir raunverulegum ljósgeislum, með því að nota algorithm til að rekja þá braut sem geisli ljóss myndi fara í alvöru heimunum.  
+
+Rasterization er miklu hraðara en ray-tracing or er því notað meira.  
+
 ━━  
 **B) Hugtök**  
 * **WebGL:**  
