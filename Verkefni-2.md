@@ -38,7 +38,7 @@ Lítill hluti brotinn af eða aðskilinn frá einhverju.
 
 ## 2.2) 3D hlutur með Three.js
 
-* Kóði:  
-* Síðan:
+* Kóði:  https://github.com/MikaelAndriIngason/FORR3FV05EU-Verkefni-2
+* Síðan: https://mikaelandriingason.github.io/FORR3FV05EU-Verkefni-2/index.html
 
 
