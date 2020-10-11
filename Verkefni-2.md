@@ -26,10 +26,10 @@ Tækni í tölvugrafíkforritun sem er notuð til að ákvarða hvort hlutur sé
 Algeng leið til að skilja stefnu ása í 3D rými.
 * **Frame buffer**  
 Hluti af RAM sem inniheldur bitmap sem keyrir myndbönd. Það inniheldur gögn sem tákna alla pixla í vídeórammanum.
-* Shaders
-  * ff
-* FPS. Afhverju er það mismunandi eftir t.d. bíómyndi og tölvuleikir
-  * ff
+* **Shaders**  
+Tegund af tölvuforriti sem er notað til að skyggja í 3D senur til að framleiða viðeigandi stig ljóss, myrkurs og lita í mynd.
+* **FPS. Afhverju er það mismunandi eftir t.d. bíómyndum og tölvuleikjum**  
+(Frames per second) er notað til að mæla framerate, fjöldi af skjámyndum sem birtast á sekúndu. Tölvuleikir þurfa að hafa hærra FPS vegna þess að þeir taka inn input.
 * Refresh rate t.d. 60 Hertz 
   * ff  
 
