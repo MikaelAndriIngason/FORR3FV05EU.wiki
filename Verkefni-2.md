@@ -40,7 +40,11 @@ Tegund af tölvuforriti sem er notað til að skyggja í 3D senur til að framle
 Mæling á tíðni (Hz), hversu of skjárinn endurteiknar sig á sekúndu. 60Hz myndi endurteikna sig 60 sinnum á sekúndu.  
 
 ━━  
-**C) Rendering pipeline í WebGL útfrá JavaScript, GLSL, buffer, triangle, rasterizer, fragment shaders**
+**C) Rendering pipeline í WebGL útfrá JavaScript, GLSL, buffer, triangle, rasterizer, fragment shaders**  
+Javascript byrjar á því að búa til gögn fyrir öll formin. 
+Vertex shader tekur við og færir alla punktana á rétta staði or reiknar síðan t.d. liti, texture.
+Síðan eru allir punktanir breyttir í þrýhyrninga, þá getur rasterization-ið byrjað að búa til pixels.
+Fragment shaders setur síðan liti á hvert pixel, þegar það allt er búið þá er 2D myndin loksins kominn!
 
 ***
 
