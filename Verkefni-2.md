@@ -18,10 +18,10 @@ Lítill hluti brotinn af eða aðskilinn frá einhverju.
 (Picture Element) minnsta byggingareiningin á skjánum þínum, þeir eru það sem mynda myndirnar á tölvuskjánum.
 * Clip space
   * ff
-* View frustum
-  * ff
-* Z-buffering
-  * ff
+* **View frustum**  
+Í 3D tölvugrafík er "view frustum" það svæði veraldarinar í tölvunii sem getur birtst á skjánum, það er sjónsvið myndavélakerfis.
+* **Z-buffering**  
+Tækni í tölvugrafíkforritun sem er notuð til að ákvarða hvort hlutur sést í senu eða ekki.
 * Right-hand coordinate system (RHS)
   * ff
 * Frame buffer
