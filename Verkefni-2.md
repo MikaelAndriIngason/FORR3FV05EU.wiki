@@ -1,5 +1,6 @@
 ## 2.1) Grunnatriðin í 3D tölvugrafík
 **A) Rasterization og ray-tracing**  
+━━  
 **B) Hugtök**  
 * **WebGL:**  
 (Web Graphics Library) er JavaScript API til að birta gagnvirka 2D og 3D grafík innan vafra án þess að nota plug-ins.
@@ -13,8 +14,8 @@ Punktur þar sem tveir eða fleiri sveigjur, línur eða brúnir mætast.
 Einföld rúmfræðileg form eins og teningur, strokka, kúla, keila, pýramídi og torus.
 * **Fragment**  
 
-* Pixel
-  * ff
+* **Pixel**  
+(Picture Element) minnsta byggingareiningin á skjánum þínum, þeir eru það sem mynda myndirnar á tölvuskjánum.
 * Clip space
   * ff
 * View frustum
@@ -30,8 +31,9 @@ Einföld rúmfræðileg form eins og teningur, strokka, kúla, keila, pýramídi
 * FPS. Afhverju er það mismunandi eftir t.d. bíómyndi og tölvuleikir
   * ff
 * Refresh rate t.d. 60 Hertz 
-  * ff
+  * ff  
 
+━━  
 **C) Rendering pipeline í WebGL útfrá JavaScript, GLSL, buffer, triangle, rasterizer, fragment shaders**
 
 ## 2.2) 3D hlutur með Three.js
