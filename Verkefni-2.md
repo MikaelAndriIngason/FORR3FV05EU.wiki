@@ -36,6 +36,8 @@ Lítill hluti brotinn af eða aðskilinn frá einhverju.
 ━━  
 **C) Rendering pipeline í WebGL útfrá JavaScript, GLSL, buffer, triangle, rasterizer, fragment shaders**
 
+***
+
 ## 2.2) 3D hlutur með Three.js
 
 * Kóði:  https://github.com/MikaelAndriIngason/FORR3FV05EU-Verkefni-2
