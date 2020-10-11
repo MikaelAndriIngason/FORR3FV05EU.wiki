@@ -7,12 +7,12 @@
 (Graphics Processing Unit) er forritanlegur örgjörvi sem sérhæfir sig í að birta allar myndir á skjá tölvunnar.
 * **GLSL**  
 (OpenGL Shading Language) er "shading language" á háu stigi með syntax byggt á C forritunarmálinu. Með GLSL er hægt að kóða shaders.
-* Vertex
-  * ff
-* Primative
-  * ff
-* Fragment
-  * ff
+* **Vertex**  
+Punktur þar sem tveir eða fleiri sveigjur, línur eða brúnir mætast.
+* **Primitive**  
+Einföld rúmfræðileg form eins og teningur, strokka, kúla, keila, pýramídi og torus.
+* **Fragment**  
+
 * Pixel
   * ff
 * Clip space
