@@ -1,5 +1,6 @@
 ## 2.1) Grunnatriðin í 3D tölvugrafík
 **A) Rasterization og ray-tracing**  
+Rasterization breytir þríhyrningunum í 3D model-um í pixels eða punkta á 2D skjá. Hvert pixel er gefið upphaflega litagildið úr þríhyrninginum. Skyggingin fer svo eftir hverning ljósin í senuni hittir pixel-ið.
 ━━  
 **B) Hugtök**  
 * **WebGL:**  
