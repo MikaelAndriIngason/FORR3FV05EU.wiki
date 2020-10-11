@@ -13,7 +13,7 @@ Punktur þar sem tveir eða fleiri sveigjur, línur eða brúnir mætast.
 * **Primitive**  
 Einföld rúmfræðileg form eins og teningur, strokka, kúla, keila, pýramídi og torus.
 * **Fragment**  
-
+Lítill hluti brotinn af eða aðskilinn frá einhverju.
 * **Pixel**  
 (Picture Element) minnsta byggingareiningin á skjánum þínum, þeir eru það sem mynda myndirnar á tölvuskjánum.
 * Clip space
