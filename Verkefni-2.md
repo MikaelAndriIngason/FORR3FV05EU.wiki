@@ -19,7 +19,7 @@ Lítill hluti brotinn af eða aðskilinn frá einhverju.
 * Clip space
   * ff
 * **View frustum**  
-Í 3D tölvugrafík er "view frustum" það svæði veraldarinar í tölvunii sem getur birtst á skjánum, það er sjónsvið myndavélakerfis.
+Í 3D tölvugrafík er "view frustum" það svæði veraldarinar í tölvuni sem getur birtst á skjánum, það er sjónsvið myndavélakerfis.
 * **Z-buffering**  
 Tækni í tölvugrafíkforritun sem er notuð til að ákvarða hvort hlutur sést í senu eða ekki.
 * **Right-hand coordinate system (RHS)**  
@@ -30,8 +30,8 @@ Hluti af RAM sem inniheldur bitmap sem keyrir myndbönd. Það inniheldur gögn 
 Tegund af tölvuforriti sem er notað til að skyggja í 3D senur til að framleiða viðeigandi stig ljóss, myrkurs og lita í mynd.
 * **FPS. Afhverju er það mismunandi eftir t.d. bíómyndum og tölvuleikjum**  
 (Frames per second) er notað til að mæla framerate, fjöldi af skjámyndum sem birtast á sekúndu. Tölvuleikir þurfa að hafa hærra FPS vegna þess að þeir taka inn input.
-* Refresh rate t.d. 60 Hertz 
-  * ff  
+* **Refresh rate t.d. 60 Hertz**   
+Mæling á tíðni (Hz), hversu of skjárinn endurteiknar sig á sekúndu. 60Hz myndi endurteikna sig 60 sinnum á sekúndu.  
 
 ━━  
 **C) Rendering pipeline í WebGL útfrá JavaScript, GLSL, buffer, triangle, rasterizer, fragment shaders**
