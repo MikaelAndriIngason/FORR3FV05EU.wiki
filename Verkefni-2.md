@@ -22,8 +22,8 @@ Einföld rúmfræðileg form eins og teningur, strokka, kúla, keila, pýramídi
 Lítill hluti brotinn af eða aðskilinn frá einhverju.
 * **Pixel**  
 (Picture Element) minnsta byggingareiningin á skjánum þínum, þeir eru það sem mynda myndirnar á tölvuskjánum.
-* Clip space
-  * ff
+* **Clip space**  
+WebGL er með sérstakt hnitakerfi sem kallast clip space. Öll gögn sem ná utan clip space-ið eru klippt af og ekki sýnt.
 * **View frustum**  
 Í 3D tölvugrafík er "view frustum" það svæði veraldarinar í tölvuni sem getur birtst á skjánum, það er sjónsvið myndavélakerfis.
 * **Z-buffering**  
