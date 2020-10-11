@@ -1,0 +1,42 @@
+## 2.1) Grunnatriðin í 3D tölvugrafík
+**A) Rasterization og ray-tracing**  
+**B) Hugtök**  
+* **WebGL:**  
+(Web Graphics Library) er JavaScript API til að birta gagnvirka 2D og 3D grafík innan vafra án þess að nota plug-ins.
+* **GPU**  
+(Graphics Processing Unit) er forritanlegur örgjörvi sem sérhæfir sig í að birta allar myndir á skjá tölvunnar.
+* **GLSL**  
+(OpenGL Shading Language) er "shading language" á háu stigi með syntax byggt á C forritunarmálinu. Með GLSL er hægt að kóða shaders.
+* Vertex
+  * ff
+* Primative
+  * ff
+* Fragment
+  * ff
+* Pixel
+  * ff
+* Clip space
+  * ff
+* View frustum
+  * ff
+* Z-buffering
+  * ff
+* Right-hand coordinate system (RHS)
+  * ff
+* Frame buffer
+  * ff
+* Shaders
+  * ff
+* FPS. Afhverju er það mismunandi eftir t.d. bíómyndi og tölvuleikir
+  * ff
+* Refresh rate t.d. 60 Hertz 
+  * ff
+
+**C) Rendering pipeline í WebGL útfrá JavaScript, GLSL, buffer, triangle, rasterizer, fragment shaders**
+
+## 2.2) 3D hlutur með Three.js
+
+* Kóði:  
+* Síðan:
+
+
