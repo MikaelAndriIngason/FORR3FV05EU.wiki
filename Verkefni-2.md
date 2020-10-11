@@ -22,10 +22,10 @@ Lítill hluti brotinn af eða aðskilinn frá einhverju.
 Í 3D tölvugrafík er "view frustum" það svæði veraldarinar í tölvunii sem getur birtst á skjánum, það er sjónsvið myndavélakerfis.
 * **Z-buffering**  
 Tækni í tölvugrafíkforritun sem er notuð til að ákvarða hvort hlutur sést í senu eða ekki.
-* Right-hand coordinate system (RHS)
-  * ff
-* Frame buffer
-  * ff
+* **Right-hand coordinate system (RHS)**  
+Algeng leið til að skilja stefnu ása í 3D rými.
+* **Frame buffer**  
+Hluti af RAM sem inniheldur bitmap sem keyrir myndbönd. Það inniheldur gögn sem tákna alla pixla í vídeórammanum.
 * Shaders
   * ff
 * FPS. Afhverju er það mismunandi eftir t.d. bíómyndi og tölvuleikir
